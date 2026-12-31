@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Study Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <div class="bot-info">
+        <div class="bot-avatar">AI</div>
+        <div>
+          <h1>Study Buddy</h1>
+          <span class="status">Online</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="voice-toggle" title="Toggle Voice Output">🔊</button>
+        <button id="theme-toggle" title="Toggle Dark Mode">🌙</button>
+        <button id="clear-chat" title="Clear Chat">🗑️</button>
+      </div>
+    </header>
+
+    <main id="messages" class="messages">
+      <div class="msg bot">Hi! I'm your AI Study Buddy. Type or click the mic to ask anything.</div>
+    </main>
+
+    <form id="chat-form" class="chat-form">
+      <button type="button" id="mic-btn" class="icon-btn" title="Speak">🎤</button>
+      <input id="user-input" type="text" placeholder="Ask something..." autocomplete="off" required />
+      <button type="submit" class="send-btn">Send</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
